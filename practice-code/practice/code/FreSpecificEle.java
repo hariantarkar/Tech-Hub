@@ -24,6 +24,7 @@ public class FreSpecificEle {
 				
 				if(entry.getKey()==ch) {
 					 count=entry.getValue();
+					 
 				}
 				
 			}
