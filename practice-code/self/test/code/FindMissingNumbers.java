@@ -20,38 +20,37 @@ Output: [3, 5]
 */
 
 public class FindMissingNumbers {
+	
 	public List<Integer>execute(List<Integer>list){
 		
-		if(list==null || list.isEmpty()) {
+		if(list==null ||list.isEmpty()) {
 			return new ArrayList<Integer>();
 		}
-		
-		Integer min=Collections.min(list);
-		Integer max=Collections.max(list);
-		
-		Set<Integer>missing=new LinkedHashSet<Integer>();
-		
+		List<Integer>result=new ArrayList<Integer>();
 		Set<Integer>set=new HashSet<Integer>(list);
 		
+		int min=Collections.min(list);
+		int max=Collections.max(list);
+		
 		for(int i=min;i<=max;i++) {
-			
 			if(!set.contains(i)) {
-				missing.add(i);
+				result.add(i);
 			}
-			
 			
 		}
 		
-		return new ArrayList<Integer>(missing);
-		
+		return result;
 	}
+	
 	public static void main(String x[]) {
+
 		
-		FindMissingNumbers fm=new FindMissingNumbers();
-		
-		List<Integer>list=Arrays.asList(1,3,5,7,9);
-		
-		System.out.print(fm.execute(list));
-		
+	FindMissingNumbers fm=new FindMissingNumbers();
+
+	List<Integer>list=Arrays.asList(1,3,11,5,7,9);
+	
+	System.out.print(fm.execute(list));
+	
+	
 	}
 }

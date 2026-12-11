@@ -16,7 +16,7 @@ public class MainApp2 {
 		JdbcTemplate template=(JdbcTemplate)context.getBean("template");
 		if(template!=null) {
 			System.out.print("database is connected....");
-			template.execute("create database IF NOT EXISTS mydata");
+			
 		}
 		else {
 			System.out.print("database is not conntect...");

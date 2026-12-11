@@ -18,25 +18,29 @@ Input: 1012
 Output: 3
 */
 public class DigitDivisors {
-
-	public int countter(int num) {
+	
+	public int CountDigitD(int num) {
 		
+		String str=String.valueOf(num);
 		int count=0;
-		int temp=num;
-		while(temp>0) {
+		for(char ch:str.toCharArray()) {
 			
-			int digit=temp%10;
-			if(digit!=0 && num % digit==0) {
+			int digit=ch-'0';
+			if(digit !=0 && num%digit==0) {
 				count++;
 			}
-			temp=temp/10;
 		}
 		return count;
 	}
+	
 	public static void main(String x[]) {
 		
-		DigitDivisors dv=new DigitDivisors();
+		DigitDivisors digitd=new DigitDivisors();
 		
-		System.out.print(dv.countter(1234));
+		System.out.print(digitd.CountDigitD(1012));
+		
+		
 	}
+	
 }
+

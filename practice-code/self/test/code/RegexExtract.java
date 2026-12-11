@@ -9,23 +9,25 @@ text="Hi, I am unable to get this gauntlet off my hand. I used it to snap my fin
 
 public class RegexExtract {
 	
-
-	public String execute(String data) {
+	public String execute(String str) {
 		
-		for(String word:data.split(" ")) {
-			if(word.contains("@")) {
-				return word;
-			}
+		for(String sentene:str.split(" ")) {
+			
+		if(sentene.contains("@")) {
+			return sentene;
+		}
 		}
 		return null;
-		
 	}
+		
+	
 	public static void main(String x[]) {
 		RegexExtract rg=new RegexExtract();
 		
-		String data="hari antarkar and hari and hariantarkar@gmail.com";
+		String data="Hari antarkar Hariantarkar01@gmail.com";
 		
-		System.out.println(rg.execute(data));
+		System.out.print(rg.execute(data));
+		
 		
 	}
 }

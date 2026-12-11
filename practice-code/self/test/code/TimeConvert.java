@@ -12,19 +12,24 @@ package self.test.code;
  */
 
 public class TimeConvert {
-	public String convert(int minutes) {
+	
+	public String execute(int timeInminutes) {
 		
-		int hours=minutes / 60;
-		int minute=minutes % 60;
+		int hours=timeInminutes/60;
+		int minutes=timeInminutes%60;
 		
-		return hours +":"+minute;
+		
+		return "\""+hours + ":"+ minutes +"\"";
 		
 	}
+	
 	public static void main(String x[]) {
 		
-		TimeConvert tc=new TimeConvert();
+		TimeConvert st=new TimeConvert();
 		
-		System.out.print(tc.convert(125));
+		System.out.print(st.execute(90));
 		
 	}
 }
+
+

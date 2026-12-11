@@ -19,26 +19,29 @@ import java.util.*;
 import java.util.Map.Entry;
 public class UniqueWordCounter {
 	
-	public int UniqueWordCounter(List<String>Sentences) {
-	
-		Set<String>set=new HashSet<>();
+	public int UniqueWords(List<String>sentences) {
 		
-		for(String sen:Sentences) {
-			
-			for(String word:sen.split(" ")) {
+		Set<String>set=new HashSet<String>();
+		
+		for(String sentence:sentences) {
+			for(String word:sentence.split(" ")) {
+				
 				set.add(word.toLowerCase());
 			}
 		}
-		
 		return set.size();
 	}
+	
+	
 	public static void main(String x[]) {
-		
+	
 		UniqueWordCounter un=new UniqueWordCounter();
 		
-		List<String>data=Arrays.asList("Hello ram","hello sham");
+		List<String>list=Arrays.asList("hari antarkar hari","neha hari patil");
+		System.out.print(un.UniqueWords(list));
 		
-		System.out.print(un.UniqueWordCounter(data));
 		
-	}
+	
+	
+	}	
 }

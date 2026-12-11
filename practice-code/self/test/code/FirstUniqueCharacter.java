@@ -20,33 +20,37 @@ import java.util.*;
 
 public class FirstUniqueCharacter {
 
-	public String execute(String data) {
+	public String execute(String str) {
 		
-		if(data==null ||data.isEmpty()) {
-			return "_";
-			
-		}
 		Map<Character,Integer>map=new LinkedHashMap<Character, Integer>();
-		for(char word:data.toCharArray()) {
+		for(char ch:str.toCharArray()) {
 			
-			map.merge(word, 1, Integer::sum);
+			map.merge(ch,1, Integer::sum);
 		}
 		
-		for(Map.Entry<Character, Integer>entry:map.entrySet()) {
+		for(Map.Entry<Character,Integer>entry:map.entrySet()) {
+			
 			if(entry.getValue()==1) {
+				
 				return String.valueOf(entry.getKey());
 			}
 		}
-	
-	return "_";
+		
+		return "_";
 	}
 	
 	public static void main(String x[]) {
 		
 		FirstUniqueCharacter fm=new FirstUniqueCharacter();
 		
-		System.out.print(fm.execute("success"));
+	String str="success";
+	System.out.print("\""+fm.execute(str)+"\"");
+	
+	
 	}
 }
+
+
+
 
 

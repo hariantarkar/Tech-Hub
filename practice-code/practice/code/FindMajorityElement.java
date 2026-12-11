@@ -5,7 +5,7 @@ public class FindMajorityElement {
 	public static void main(String x[]) {
 	
 	
-		int a[]= {1,2,2,2,3,4,2,5,2,6,2};
+		int a[]= {1,2,2,2,2,2,2,2,3,4,2,5,2,6,2};
 		int element=-1;boolean found=false;
 		for(int i=0;i<a.length;i++ ) {
 			int count=0;

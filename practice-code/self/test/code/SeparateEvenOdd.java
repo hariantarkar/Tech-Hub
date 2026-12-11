@@ -1,6 +1,5 @@
 package self.test.code;
 import java.util.*;
-import java.util.Map;
 
 /**
  
@@ -18,46 +17,40 @@ Output: [4, 8, 2], [9, 1, 3]
 */
 
 public class SeparateEvenOdd {
-	public static final String Even="even";
-	public static final String ODD="odd";
-	
-	public Map<String,List<Integer>>execute(int input){
+	private static final String even="even";
+	private static final String odd="odd";
+	public Map<String,List<Integer>>execute(int num){
 		
+		List<Integer>even=new ArrayList<Integer>();
+		List<Integer>odd=new ArrayList<Integer>();
 		
-		List<Integer>even=new ArrayList<>();
-		List<Integer>odd=new ArrayList<>();
-		
-		String str=String.valueOf(input);
-		
-		for(char c:str.toCharArray()) {
+		String str=String.valueOf(num);
+		for(char ch:str.toCharArray()) {
 			
-			int digit=c -'0';
-			if(digit %2==0 ) {
-				
+			int digit=ch-'0';
+			if(digit%2==0) {
 				even.add(digit);
-			}else {
+			}
+			else {
 				odd.add(digit);
 			}
 			
 		}
+		Map<String,List<Integer>>map=new LinkedHashMap<String, List<Integer>>();
+		map.put(SeparateEvenOdd.even,even);
+		map.put(SeparateEvenOdd.odd, odd);
 		
-		
-		Map<String,List<Integer>>result=new HashMap<>();
-		
-		result.put(SeparateEvenOdd.Even, even);
-		result.put(SeparateEvenOdd.ODD, odd);
-		
-		
-		
-		
-		return result;
-		
+		return map;
 	}
 	public static void main(String x[]) {
 		
+	
 		SeparateEvenOdd sp=new SeparateEvenOdd();
-		
-		System.out.println(sp.execute(12345678));
+	
+	System.out.print(sp.execute(123456789));
+	
 		
 	}
 }
+
+
