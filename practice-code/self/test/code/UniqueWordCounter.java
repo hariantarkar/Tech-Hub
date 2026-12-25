@@ -37,7 +37,7 @@ public class UniqueWordCounter {
 	
 		UniqueWordCounter un=new UniqueWordCounter();
 		
-		List<String>list=Arrays.asList("hari antarkar hari","neha hari patil");
+		List<String>list=Arrays.asList("hari antarkar hari"," hari patil");
 		System.out.print(un.UniqueWords(list));
 		
 		

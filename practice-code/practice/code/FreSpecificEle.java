@@ -1,4 +1,4 @@
-package practice.code;
+ package practice.code;
 import java.util.*;
 import java.util.Map.Entry;
 public class FreSpecificEle {

@@ -11,7 +11,7 @@ public class smallAndLargestEle {
 		
 		List<Integer>list=new ArrayList<Integer>(set);
 		System.out.println("smallest num: "+list.get(0));
-		
+	
 		System.out.print("largest num: "+list.get(list.size()-1));
 		
 	}

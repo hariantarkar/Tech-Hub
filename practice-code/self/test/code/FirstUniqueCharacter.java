@@ -32,7 +32,7 @@ public class FirstUniqueCharacter {
 			
 			if(entry.getValue()==1) {
 				
-				return String.valueOf(entry.getKey());
+				return "\""+String.valueOf(entry.getKey())+"\"";
 			}
 		}
 		
@@ -44,7 +44,7 @@ public class FirstUniqueCharacter {
 		FirstUniqueCharacter fm=new FirstUniqueCharacter();
 		
 	String str="success";
-	System.out.print("\""+fm.execute(str)+"\"");
+	System.out.print(fm.execute(str));
 	
 	
 	}
